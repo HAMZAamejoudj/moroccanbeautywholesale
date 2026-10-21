@@ -40,7 +40,7 @@ export function MobileMenu() {
           ))}
           <Button variant="hero" className="mt-4" asChild>
             <a
-              href="https://wa.me/212641517831"
+              href="https://wa.me/212633760405"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center w-full"
