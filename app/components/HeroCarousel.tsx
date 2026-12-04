@@ -299,7 +299,7 @@ export function HeroCarousel({
                   src={img.src}
                   srcSet={img.srcSet}
                   sizes={SIZES}
-                  alt={active ? s.imageAlt : ""}
+                  alt={s.imageAlt}
                   aria-hidden={!active}
                   width={1280}
                   height={960}

@@ -4,17 +4,42 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "cookie", "key": "NEXT_LOCALE", "value": "fr" }],
+      "has": [
+        {
+          "type": "cookie",
+          "key": "NEXT_LOCALE",
+          "value": "fr"
+        }
+      ],
       "destination": "/fr/",
       "permanent": false
     },
     {
       "source": "/",
-      "has": [{ "type": "cookie", "key": "NEXT_LOCALE", "value": "ar" }],
+      "has": [
+        {
+          "type": "cookie",
+          "key": "NEXT_LOCALE",
+          "value": "ar"
+        }
+      ],
       "destination": "/ar/",
       "permanent": false
     },
-    { "source": "/:page(about|benefits|blog|contact|private-label)", "destination": "/en/:page/", "permanent": true },
-    { "source": "/:page(about|benefits|blog|contact|private-label)/", "destination": "/en/:page/", "permanent": true }
+    {
+      "source": "/",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/:page(about|benefits|blog|contact|private-label)",
+      "destination": "/en/:page/",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|benefits|blog|contact|private-label)/",
+      "destination": "/en/:page/",
+      "permanent": true
+    }
   ]
 }

@@ -66,11 +66,12 @@ const htaccessContent = `#######################################
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\\. [NC]
   RewriteRule ^(.*)$ https://moroccanbeautywholesale.com/$1 [R=301,L]
-  # "/" serves the English homepage directly (index.html, canonical /en/).
   # A visitor who chose French or Arabic (NEXT_LOCALE cookie set by the language switcher)
   # is sent to that version server-side, before any HTML is rendered. 302: preference can change.
   RewriteCond %{HTTP_COOKIE} (^|;\\s*)NEXT_LOCALE=(fr|ar)(;|$)
   RewriteRule ^$ /%2/ [R=302,L]
+  # Everyone else: English. Server-side, so search engines see one URL per page (/en/ is canonical).
+  RewriteRule ^$ /en/ [R=302,L]
 </IfModule>
 
 #######################################

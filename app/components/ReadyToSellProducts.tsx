@@ -37,6 +37,8 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
   const isRtl = lang === "ar";
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
 
+  const detailsLabel = lang === "ar" ? "تفاصيل" : lang === "fr" ? "Détails :" : "Details:";
+
   const getSubNote = () => {
     if (lang === "ar")
       return "تتوفر أحجام التجزئة والجملة، بالإضافة إلى وضع علامتك التجارية الخاصة.";
@@ -184,12 +186,14 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
                       </Link>
                     ) : null}
                     <div className="flex items-center justify-between gap-3 sm:justify-end sm:ms-auto">
+                    {/* Unique, descriptive anchor per card (product page) instead of 7 identical "price list" links */}
                     <Link
-                      href={`/${lang}/contact/`}
-                      aria-label={priceLabel}
+                      href={productHref ?? `/${lang}/contact/`}
                       className="inline-flex items-center gap-2 text-sm font-semibold text-[#284B35] hover:text-[#1E3827] group/link transition-colors"
                     >
-                      <span className="underline underline-offset-4">{dict.cta}</span>
+                      <span className="underline underline-offset-4">
+                        {productHref ? `${detailsLabel} ${item.name}` : priceLabel}
+                      </span>
                       <ArrowIcon className="w-4 h-4 transition-transform group-hover/link:translate-x-1" />
                     </Link>
 
@@ -201,7 +205,6 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
                       aria-label={waLabel}
                     >
                       <WhatsAppIcon className="w-4 h-4 text-[#284B35]" />
-                      <span className="hidden sm:inline">WhatsApp</span>
                     </a>
                     </div>
                   </div>

@@ -27,7 +27,7 @@ function CarrierRow({ duplicate = false }: { duplicate?: boolean }) {
         >
           <Image
             src={carrier.src}
-            alt={duplicate ? "" : carrier.name}
+            alt={carrier.name}
             aria-hidden={duplicate || undefined}
             width={carrier.width}
             height={carrier.height}
