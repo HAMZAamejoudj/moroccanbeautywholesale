@@ -12,6 +12,7 @@ excerpt: "Cosmetic or culinary, deodorized or traditional, glass or bulk: what t
 coverImage: "Own photo: argan oil dropper bottles on a table in the Agadir workshop, no third-party labels"
 coverAlt: "Argan oil dropper bottles ready for wholesale orders"
 related: ["importing-moroccan-cosmetics", "private-label-moroccan-cosmetics"]
+updated: "2026-12-04"
 ---
 
 Argan oil is the product most people think of first when they hear "Moroccan beauty". It sells well in concept stores, spas and online shops, and customers already know the name. That popularity is also why the market is full of oils that are diluted, old or wrongly labelled. This guide explains what to look for when you buy argan oil wholesale, so the oil you put on your shelf is the oil your customers expect.
@@ -76,6 +77,8 @@ Argan oil keeps best in a cool place, away from direct light and heat. Unopened 
 
 Buy cosmetic (not culinary) argan oil, choose traditional or deodorized depending on your customers, avoid prices that look too good to be true, and always ask for a COA and batch number. Start with a small mixed order, learn what your customers buy, then reorder.
 
+*Ready to order? Formats, minimum order and custom labels are on our [cosmetic argan oil wholesale page](/products/argan-oil/). For the ingredient itself, read [argan oil benefits for skin and hair](/benefits/argan-oil/).*
+
 ## FAQ
 
 ### What is the minimum order for wholesale argan oil?
@@ -92,4 +95,4 @@ Ask for a Certificate of Analysis for the batch, check that the ingredient list 
 
 ---
 
-**Ready to stock argan oil?** Request our price list or send us a message on WhatsApp. We reply within 24 hours on business days.
+**Ready to stock argan oil?** Ask us for prices and formats or send us a message on WhatsApp. We reply within 24 hours on business days.

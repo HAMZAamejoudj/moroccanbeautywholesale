@@ -10,6 +10,18 @@ import { siteConfig } from "@/lib/siteConfig";
 
 import { getDictionary } from "../../dictionaries";
 import { buildPageMetadata, type SeoLocale } from "@/lib/seo";
+import { getMetas } from "@/lib/content";
+import { getPagesUi } from "@/lib/pagesUi";
+
+/** Hub card id -> detailed guide slug (/[lang]/benefits/<slug>/). */
+const GUIDE_SLUG: Record<string, string> = {
+  "rhassoul-clay": "rhassoul-clay",
+  "prickly-pear": "prickly-pear-seed-oil",
+  "blue-nila": "nila-powder",
+  "aker-fassi": "aker-fassi",
+  "argan-oil": "argan-oil",
+  "black-soap": "moroccan-black-soap",
+};
 
 type BenefitItem = { title: string; desc: string };
 
@@ -58,6 +70,12 @@ export default async function BenefitsPage({
   const isRtl = lang === "ar";
   const ArrowIcon = isRtl ? ArrowLeft : ArrowRight;
   const ingredients = dict.benefits.ingredients as Ingredient[];
+  const pagesUi = getPagesUi(lang);
+  const guides = getMetas("benefits", lang);
+  const guideHref = (id: string) => {
+    const slug = GUIDE_SLUG[id];
+    return slug && guides.some((g) => g.slug === slug) ? `/${lang}/benefits/${slug}/` : null;
+  };
 
   return (
     <div className="min-h-screen bg-background text-foreground selection:bg-argan/20">
@@ -121,14 +139,15 @@ export default async function BenefitsPage({
                 id={ingredient.id}
                 className="bg-background rounded-3xl overflow-hidden border border-border shadow-sm hover:shadow-elevated transition-shadow flex flex-col group h-full scroll-mt-32"
               >
-                <div className="relative w-full overflow-hidden shrink-0 leading-none">
+                {/* Fixed 4:3 frame: every card image has the same size whatever the photo's own ratio */}
+                <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#F6F2EC]">
                   <Image
                     src={ingredient.image}
                     alt={ingredient.title}
-                    width={1200}
-                    height={675}
+                    width={800}
+                    height={600}
                     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                    className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                     loading="lazy"
                   />
                 </div>
@@ -166,6 +185,15 @@ export default async function BenefitsPage({
                     </p>
                   </div>
 
+                  {guideHref(ingredient.id) && (
+                    <Link
+                      href={guideHref(ingredient.id)!}
+                      className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-deep-brown underline decoration-brand-green/40 underline-offset-4 hover:text-brand-green"
+                    >
+                      {pagesUi.fullGuide}: {ingredient.chipLabel}
+                      <ArrowIcon className="w-3.5 h-3.5" />
+                    </Link>
+                  )}
                   <a
                     href={whatsappUrl(
                       dict.benefits.whatsappPriceMessage.replace(
@@ -185,6 +213,29 @@ export default async function BenefitsPage({
             ))}
           </div>
         </section>
+
+        {/* Detailed guides */}
+        {guides.length > 0 && (
+          <section className="container px-4 lg:px-8 mb-16 lg:mb-24" aria-labelledby="ingredient-guides">
+            <h2 id="ingredient-guides" className="font-serif text-3xl font-bold text-foreground">
+              {pagesUi.hubGuides}
+            </h2>
+            <p className="mt-2 max-w-3xl text-warm-secondary">{pagesUi.hubGuidesIntro}</p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {guides.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={`/${lang}/benefits/${g.slug}/`}
+                    className="flex h-full items-center justify-between gap-3 rounded-xl border border-border bg-background px-4 py-3 text-[15px] font-medium text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                  >
+                    {g.title}
+                    <ArrowIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Additional Info Sections */}
         <section className="container px-4 lg:px-8 py-16 lg:py-24">

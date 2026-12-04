@@ -19,6 +19,7 @@ const pages = [
   ["benefits", "app/[lang]/benefits/page.tsx", "monthly", "0.8"],
   ["private-label", "app/[lang]/private-label/page.tsx", "monthly", "0.8"],
   ["contact", "app/[lang]/contact/page.tsx", "monthly", "0.8"],
+  ["products", "app/[lang]/products/page.tsx", "weekly", "0.9"],
 ];
 
 const urlFor = (lang, segment) => `${BASE}/${lang}/${segment ? segment + "/" : ""}`;
@@ -41,6 +42,33 @@ for (const [segment, src, changefreq, priority] of pages) {
   const lastmod = mtime(src);
   out.push(`  <!-- ${segment || "home"} -->`);
   for (const l of LANGS) out.push(entry({ loc: urlFor(l, segment), langs: LANGS, segment, lastmod, changefreq, priority }));
+}
+
+// Markdown collections: benefits guides, product pages, audience landing pages.
+// A language is listed only when that translation exists and is not a draft (same rule as the pages).
+const collections = [
+  ["benefits", (slug) => `benefits/${slug}`, "monthly", "0.7"],
+  ["products", (slug) => `products/${slug}`, "monthly", "0.8"],
+  ["solutions", (slug) => slug, "monthly", "0.9"],
+];
+for (const [name, seg, changefreq, priority] of collections) {
+  const dir = path.join(root, "content", name, "en");
+  if (!fs.existsSync(dir)) continue;
+  out.push(`  <!-- ${name} -->`);
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".md")).sort()) {
+    const slug = file.replace(/\.md$/, "");
+    const metas = Object.fromEntries(
+      LANGS.map((l) => {
+        const p = path.join(root, "content", name, l, file);
+        return [l, fs.existsSync(p) ? matter(fs.readFileSync(p, "utf8")).data : null];
+      }),
+    );
+    const langs = LANGS.filter((l) => metas[l] && metas[l].draft !== true);
+    for (const l of langs) {
+      const m = metas[l];
+      out.push(entry({ loc: urlFor(l, seg(slug)), langs, segment: seg(slug), lastmod: day(m.updated ?? m.date), changefreq, priority }));
+    }
+  }
 }
 
 // Blog

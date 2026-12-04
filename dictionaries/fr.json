@@ -155,21 +155,21 @@
         "id": "rhassoul-clay",
         "title": "Bienfaits de l'Argile Rhassoul",
         "chipLabel": "Argile Rhassoul",
-        "description": "L'argile Rhassoul, également appelée Ghassoul, est une argile minérale naturelle récoltée dans les montagnes de l'Atlas. Reconnue pour sa composition absorbante, c'est un incontournable des rituels de hammam marocains.",
-        "usage": "Idéal pour les masques faciaux, les masques capillaires ou les gommages du corps lorsqu'il est mélangé avec de l'eau de rose ou de l'huile d'argan.",
-        "image": "/images/ingredients/rhassoul-clay.webp",
+        "description": "Le rhassoul (ghassoul) est une argile riche en magnésium extraite du Moyen Atlas, utilisée depuis des siècles au hammam pour laver la peau et les cheveux. Mélangée à l'eau, elle forme une pâte douce qui absorbe l'excès de sébum.",
+        "usage": "Mélangez 1 à 2 cuillères à soupe avec de l'eau ou de l'eau de rose, posez 5 à 10 minutes puis rincez. Évitez les yeux ; elle peut assécher les peaux ou cheveux secs.",
+        "image": "/images/benefits-rhassoul-clay.webp",
         "benefits": [
           {
-            "title": "Purifie",
-            "desc": "Aide à éliminer les impuretés et l'excès de sébum de la peau."
+            "title": "Nettoyage doux",
+            "desc": "Absorbe l'excès de sébum et les impuretés, sans savon."
           },
           {
-            "title": "Équilibre",
-            "desc": "Régule la production de sébum, la rendant adaptée aux peaux grasses et mixtes."
+            "title": "Masque visage et cheveux",
+            "desc": "Utilisée en masque et en lavage capillaire traditionnel."
           },
           {
-            "title": "Affine la Texture",
-            "desc": "Resserre les pores, lisse les zones rugueuses et favorise un teint éclatant."
+            "title": "Peau douce",
+            "desc": "Laisse la peau nette et douce après rinçage."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -179,21 +179,21 @@
         "id": "prickly-pear",
         "title": "Bienfaits de l'Huile de Figue de Barbarie",
         "chipLabel": "Huile de Figue de Barbarie",
-        "description": "L'huile de graines de figue de barbarie, pressée à froid à partir des graines du cactus Opuntia, est un ingrédient marocain très prisé pour sa teneur élevée en vitamine E et en acides gras essentiels.",
-        "usage": "Peut être appliqué localement sur la peau, les cheveux et les ongles, ou incorporé dans des sérums.",
-        "image": "/images/ingredients/prickly-pear-oil.webp",
+        "description": "L'huile de figue de Barbarie est pressée à partir des minuscules graines du fruit de l'Opuntia. Son rendement très faible en fait l'une des huiles cosmétiques les plus rares. Riche en acide linoléique, elle pénètre vite.",
+        "usage": "Appliquez 2 à 3 gouttes sur peau propre et légèrement humide, seule ou dans une crème. Conservez-la à l'abri de la lumière et de la chaleur : elle s'oxyde plus vite que l'argan.",
+        "image": "/images/benefits-prickly-pear.webp",
         "benefits": [
           {
-            "title": "Hydratation",
-            "desc": "Hydrate intensément les peaux sèches et sensibles."
+            "title": "Texture légère",
+            "desc": "Pénètre rapidement, idéale en huile visage ou sérum."
           },
           {
-            "title": "Croissance des Cheveux",
-            "desc": "Nourrit le cuir chevelu et favorise des follicules pileux plus forts."
+            "title": "Peau plus confortable",
+            "desc": "Huile émolliente qui adoucit les zones sèches."
           },
           {
-            "title": "Renforcement des Ongles",
-            "desc": "Aide à prévenir la fragilité et améliore la résilience des ongles."
+            "title": "Positionnement premium",
+            "desc": "Une huile rare adaptée aux petits formats à forte valeur."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -203,21 +203,21 @@
         "id": "blue-nila",
         "title": "Bienfaits de la Poudre de Nila Bleu",
         "chipLabel": "Nila Bleu",
-        "description": "Le Nila Bleu est une poudre naturelle à base de plantes traditionnellement utilisée pour ses propriétés apaisantes et éclaircissantes. Il est populaire dans les formulations de soins de la peau.",
-        "usage": "Souvent mélangé dans des masques, des gommages ou des crèmes pour un coup d'éclat naturel.",
-        "image": "/images/ingredients/nila-powder.webp",
+        "description": "Le nila bleu est une poudre de beauté traditionnelle saharienne et marocaine, généralement associée aux plantes à indigo (Indigofera). On la mélange au savon noir ou à des masques au hammam. Sa réputation d'unifier le teint n'est pas confirmée par des études.",
+        "usage": "Mélangez un peu de poudre à du savon noir, du yaourt ou de l'eau, appliquez en masque court puis rincez bien. Faites un test préalable : elle peut tacher la peau, les ongles et le linge.",
+        "image": "/images/benefits-blue-nila.webp",
         "benefits": [
           {
-            "title": "Éclat",
-            "desc": "Éclaircit la peau terne et restaure l'éclat naturel."
+            "title": "Masque traditionnel du hammam",
+            "desc": "Utilisé depuis des générations avec le savon noir."
           },
           {
-            "title": "Clarté",
-            "desc": "Aide à unifier le teint et à réduire l'hyperpigmentation."
+            "title": "Couleur et rituel",
+            "desc": "Son bleu intense en fait un produit marquant et facile à présenter en boutique ou en spa."
           },
           {
-            "title": "Apaisement",
-            "desc": "Apaise la peau irritée ou enflammée."
+            "title": "Simple d'emploi",
+            "desc": "Une petite quantité suffit ; rincez soigneusement pour éviter les taches."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -227,21 +227,21 @@
         "id": "aker-fassi",
         "title": "Bienfaits de l'Aker Fassi",
         "chipLabel": "Aker Fassi",
-        "description": "L'Aker Fassi, fabriqué à partir de pétales de coquelicot et d'écorce de grenade, est un pigment marocain traditionnel. Connu pour ses propriétés exfoliantes et éclaircissantes, il ajoute également un fard à joues naturel.",
-        "usage": "Peut être utilisé dans des masques faciaux, des gommages ou infusé dans des produits cosmétiques.",
-        "image": "/images/ingredients/aker-fassi.webp",
+        "description": "L'aker fassi est un fard traditionnel marocain pour les lèvres et les joues, généralement décrit comme fait de pétales de coquelicot et d'écorce de grenade ; les recettes varient. On l'apprécie pour sa couleur plus que pour des bienfaits prouvés.",
+        "usage": "Humidifiez avec une goutte d'eau ou d'huile et tamponnez sur les lèvres ou les joues. Faites un test préalable et vérifiez la réglementation des colorants dans votre pays avant la revente.",
+        "image": "/images/benefits-aker-fassi.webp",
         "benefits": [
           {
-            "title": "Colorant Naturel",
-            "desc": "Ajoute des tons roses doux aux formulations de soins."
+            "title": "Couleur naturelle",
+            "desc": "Donne aux lèvres et aux joues une teinte rouge rosé."
           },
           {
-            "title": "Propriétés Antioxydantes",
-            "desc": "Riche en polyphénols qui protègent et nourrissent la peau."
+            "title": "Tradition marocaine",
+            "desc": "Un produit patrimonial avec une histoire qui plaît aux clients."
           },
           {
-            "title": "Exfoliant et apaisant",
-            "desc": "Lisse légèrement la peau tout en calmant les irritations."
+            "title": "Idéal en cadeau",
+            "desc": "Les petits pots en terre cuite se vendent bien en boutique."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -251,25 +251,21 @@
         "id": "argan-oil",
         "title": "Bienfaits de l'Huile d'Argan",
         "chipLabel": "Huile d'Argan",
-        "description": "L'huile d'argan est souvent appelée « l'or liquide » en raison de son incroyable polyvalence. Extraite des noyaux de l'arganier, cette huile est riche en vitamine E, en acides gras et en antioxydants.",
-        "usage": "Peut être appliqué directement sur la peau, mélangé à des crèmes ou ajouté à des soins capillaires.",
-        "image": "/images/ingredients/argan-oil.webp",
+        "description": "L'huile d'argan cosmétique est pressée à partir des amandons non torréfiés de l'arganier, qui pousse presque uniquement dans le sud-ouest du Maroc. Elle est riche en acides oléique et linoléique et en vitamine E.",
+        "usage": "Appliquez quelques gouttes sur la peau, les pointes ou les ongles, ou ajoutez-la à une crème. Faites un test préalable et demandez l'avis d'un médecin en cas d'allergie aux fruits à coque.",
+        "image": "/images/about-manufacturing.webp",
         "benefits": [
           {
-            "title": "Hydrate la Peau",
-            "desc": "Hydrate en profondeur sans laisser de résidu gras."
+            "title": "Peau plus confortable",
+            "desc": "Adoucit les peaux sèches sans effet gras."
           },
           {
-            "title": "Renforcement Capillaire",
-            "desc": "Réduit les frisottis, renforce la tige du cheveu et améliore la brillance."
+            "title": "Cheveux plus lisses",
+            "desc": "Apporte de la brillance et atténue l'aspect des frisottis."
           },
           {
-            "title": "Adoucissante",
-            "desc": "Aide à garder la peau douce et souple."
-          },
-          {
-            "title": "Protection UV",
-            "desc": "Offre une légère protection contre les agressions environnementales."
+            "title": "Polyvalente",
+            "desc": "Visage, corps, cheveux et ongles : une huile, plusieurs usages."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -279,25 +275,21 @@
         "id": "black-soap",
         "title": "Bienfaits du Savon Noir Marocain",
         "chipLabel": "Savon Noir",
-        "description": "Le savon noir marocain (savon Beldi) est un incontournable des hammams traditionnels. Composé d'huile d'olive et d'olives écrasées, il est riche en vitamine E.",
-        "usage": "Appliquez comme savon corporel pendant un hammam, laissez agir 5 à 10 minutes, puis rincez.",
-        "image": "/images/ingredients/beldi-black-soap.webp",
+        "description": "Le savon noir marocain (savon beldi) est un savon mou à base d'olive utilisé au début du rituel du hammam. On l'applique sur peau humide, on le laisse poser quelques minutes, puis on rince avant le gant kessa.",
+        "usage": "Appliquez un peu de savon sur peau humide dans une pièce chaude, laissez poser 5 à 10 minutes, rincez puis gommez au gant kessa. Évitez les yeux ; comme tout savon, il peut dessécher les peaux sensibles.",
+        "image": "/images/products/moroccan-black-soap.webp",
         "benefits": [
           {
-            "title": "Nettoyage en Profondeur",
-            "desc": "Élimine efficacement la saleté, les cellules mortes et les impuretés."
+            "title": "Nettoyant traditionnel du hammam",
+            "desc": "Nettoie le corps, première étape du rituel."
           },
           {
-            "title": "Exfolie Naturellement",
-            "desc": "Lisse les peaux rugueuses sans provoquer d'irritation."
+            "title": "Prépare le gommage",
+            "desc": "Assouplit la peau avant le gant kessa."
           },
           {
-            "title": "Hydrate",
-            "desc": "Équilibre l'hydratation tout en nettoyant."
-          },
-          {
-            "title": "Teint et acné",
-            "desc": "Aide à réduire les imperfections et la pigmentation inégale."
+            "title": "Facile à présenter",
+            "desc": "Un produit simple et connu, pour spas et boutiques."
           }
         ],
         "keyBenefitsLabel": "Principaux Bienfaits",
@@ -698,8 +690,65 @@
         "Commande minimum : 50 pièces",
         "Commandes mixtes bienvenues",
         "Réponse sous 24 heures",
-        "Atelier à Agadir"
-      ]
+        "Fabrication à Marrakech"
+      ],
+      "slides": [
+        {
+          "id": "wholesale",
+          "eyebrow": "Beauté marocaine en gros",
+          "headline": "La beauté marocaine authentique, prête pour votre activité.",
+          "description": "Des produits de beauté marocains authentiques, conditionnés avec soin et prêts à la vente. Composez votre gamme avec des commandes de gros dès 50 pièces.",
+          "primary": {
+            "label": "Découvrir nos produits",
+            "href": "/products/"
+          },
+          "secondary": {
+            "label": "Demander la liste de prix",
+            "href": "/contact/"
+          },
+          "imageAlt": "Produits de beauté marocains étiquetés : savon noir, poudre de ghassoul, masque au nila, huile d'argan et beurre de karité"
+        },
+        {
+          "id": "private-label",
+          "eyebrow": "Votre logo. Votre marque.",
+          "headline": "Votre marque, le savoir-faire beauté du Maroc.",
+          "description": "Donnez vie à votre marque avec des produits de beauté marocains authentiques et un étiquetage personnalisé, dès 50 pièces.",
+          "primary": {
+            "label": "Découvrir la marque blanche",
+            "href": "/private-label/"
+          },
+          "secondary": {
+            "label": "Parlons de votre projet",
+            "href": "/contact/"
+          },
+          "imageAlt": "Gants kessa marocains de quatre couleurs, chacun avec une bande prête pour votre logo"
+        },
+        {
+          "id": "hammam",
+          "eyebrow": "Solutions beauté pour les professionnels",
+          "headline": "Offrez le rituel de beauté marocain à vos clients.",
+          "description": "Les essentiels de la beauté marocaine pour spas, hammams, hôtels, boutiques de beauté et e-commerçants.",
+          "primary": {
+            "label": "Découvrir la collection",
+            "href": "/spa-hammam-supplies/"
+          },
+          "secondary": {
+            "label": "Demander notre liste de prix",
+            "href": "/contact/"
+          },
+          "imageAlt": "Set hammam marocain : pots étiquetés de savon noir et de poudre de ghassoul avec un gant kessa emballé"
+        }
+      ],
+      "controls": {
+        "region": "À la une",
+        "slide": "Diapositive",
+        "of": "sur",
+        "prev": "Diapositive précédente",
+        "next": "Diapositive suivante",
+        "pause": "Mettre le diaporama en pause",
+        "play": "Lancer le diaporama",
+        "goTo": "Aller à la diapositive"
+      }
     },
     "whoItsFor": {
       "title": "À qui s'adresse notre service",
@@ -709,24 +758,24 @@
           "id": "shops",
           "title": "Boutiques et concept stores",
           "description": "La beauté marocaine se vend très bien aux côtés de la décoration, du thé et de l'artisanat. Produits finis étiquetés et coffrets cadeaux en volumes adaptés aux boutiques indépendantes.",
-          "linkText": "Guide huile d'argan en gros",
-          "href": "/blog/wholesale-argan-oil-guide/",
+          "linkText": "Grossiste pour boutiques et e-commerçants",
+          "href": "/shops-online-sellers/",
           "image": "/images/audience-shops.webp"
         },
         {
           "id": "spas",
           "title": "Spas et hammams",
           "description": "Formats professionnels de savon noir et rhassoul pour les cabines de soin, gants de kessa par lot et formats revente pour votre comptoir d'accueil.",
-          "linkText": "Guide savon noir pour spas",
-          "href": "/blog/moroccan-black-soap-wholesale/",
+          "linkText": "Fournitures pour spas et hammams",
+          "href": "/spa-hammam-supplies/",
           "image": "/images/audience-spas.webp"
         },
         {
           "id": "hotels",
           "title": "Hôtels et riads",
           "description": "Huile d'argan, savon noir et eau de rose pour chambres d'hôtes et spas intégrés — une attention raffinée dont les clients se souviennent.",
-          "linkText": "Kits hammam pour hôtels",
-          "href": "/blog/hammam-kit-hotels-spas/",
+          "linkText": "Produits d'accueil pour hôtels et riads",
+          "href": "/hotel-amenities/",
           "image": "/images/audience-hotels.webp"
         },
         {
@@ -751,9 +800,10 @@
           "name": "Huile d'argan (cosmétique)",
           "format": "Sur demande",
           "popularWith": "Boutiques, e-commerce, hôtels",
-          "image": "/images/hero-ingredients-background.webp",
+          "image": "/images/products/argan-oil-dropper-bottles.webp",
           "guideSlug": "wholesale-argan-oil-guide",
-          "guideLinkLabel": "Guide huile d'argan en gros"
+          "guideLinkLabel": "Guide huile d'argan en gros",
+          "productSlug": "argan-oil"
         },
         {
           "name": "Savon noir marocain",
@@ -761,27 +811,31 @@
           "popularWith": "Spas, hammams, boutiques",
           "image": "/images/card-premium-oils.webp",
           "guideSlug": "moroccan-black-soap-wholesale",
-          "guideLinkLabel": "Guide savon noir en gros"
+          "guideLinkLabel": "Guide savon noir en gros",
+          "productSlug": "moroccan-black-soap"
         },
         {
           "name": "Argile Ghassoul",
           "format": "Sur demande",
           "popularWith": "Spas, boutiques",
-          "image": "/images/hero-ingredients-background.webp",
+          "image": "/images/products/rhassoul-clay-powder.webp",
           "guideSlug": "rhassoul-clay-guide",
-          "guideLinkLabel": "Guide rhassoul"
+          "guideLinkLabel": "Guide rhassoul",
+          "productSlug": "rhassoul-clay"
         },
         {
           "name": "Eau de rose",
           "format": "Sur demande",
           "popularWith": "Boutiques, e-commerce",
-          "image": "/images/products/moroccan-rose-water.webp"
+          "image": "/images/products/rose-water-spray-bottles.webp",
+          "productSlug": "rose-water"
         },
         {
           "name": "Gants exfoliants Kessa",
           "format": "Sur demande",
           "popularWith": "Spas, hammams, hôtels",
-          "image": "/images/card-premium-oils.webp"
+          "image": "/images/products/kessa-glove-custom-logo.webp",
+          "productSlug": "kessa-glove"
         },
         {
           "name": "Kits de hammam",
@@ -789,7 +843,8 @@
           "popularWith": "Boutiques, cadeaux, hôtels",
           "image": "/images/card-premium-oils.webp",
           "guideSlug": "hammam-kit-hotels-spas",
-          "guideLinkLabel": "Guide kits hammam"
+          "guideLinkLabel": "Guide kits hammam",
+          "productSlug": "hammam-kit"
         }
       ],
       "footerNote": "Demandez la liste de prix pour consulter les formats actuels et les tarifs.",

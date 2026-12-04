@@ -12,6 +12,7 @@ excerpt: "مجموعة الحمام تحوّل منتجات بسيطة إلى ت
 coverImage: "Own photo: hammam kit laid out on a towel (black soap, kessa glove, rhassoul, rose water, argan oil)"
 coverAlt: "مجموعة حمام مغربية مع صابون أسود وكيسة ورحاسول وزيت أرغان"
 related: ["moroccan-black-soap-wholesale", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 مجموعة الحمام المغربي تجمع منتجات الطقس التقليدي. للفندق: amenity لا يُنسى. للسبا: أساس علاج مميز. للمتجر: هدية تشرح نفسها. المهم: الأحجام المناسبة وشرح واضح للطقس.
@@ -58,6 +59,8 @@ related: ["moroccan-black-soap-wholesale", "rhassoul-clay-guide"]
 ## الطلب بالجملة
 
 **طلب مختلط** طبيعي: صابون أسود، كيسة، رحاسول، مياه زهرية، أرغان من 50 قطعة. [علامة خاصة](/blog/private-label-moroccan-cosmetics) متاحة.
+
+*هل أنت جاهز للطلب؟ اطّلع على صفحة [أطقم الحمام المغربي بالجملة](/products/hammam-kit/)، وعلى صفحتي [السبا والحمامات](/spa-hammam-supplies/) و[الفنادق والرياضات](/hotel-amenities/).*
 
 ## FAQ
 

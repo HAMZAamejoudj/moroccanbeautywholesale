@@ -6,6 +6,7 @@ import { useParams } from "next/navigation";
 import { siteConfig } from "@/lib/siteConfig";
 import { businessFacts } from "@/lib/businessFacts";
 import { paymentLogos } from "@/lib/site";
+import { getPagesUi, SOLUTION_SLUGS } from "@/lib/pagesUi";
 
 const footerPaymentLogoStyles: Record<
   string,
@@ -89,7 +90,7 @@ const footerTranslations: Record<
     paymentTitle: "Moyens de paiement",
     home: "Accueil",
     about: "À propos",
-    benefits: "Avantages",
+    benefits: "Bienfaits",
     privateLabel: "Marque Blanche",
     blog: "Blog et Guides",
     contact: "Contact et Devis",
@@ -115,7 +116,7 @@ const footerTranslations: Record<
     paymentTitle: "طرق الدفع المقبولة",
     home: "الرئيسية",
     about: "من نحن",
-    benefits: "المزايا",
+    benefits: "الفوائد",
     privateLabel: "علامة خاصة",
     blog: "المدونة",
     contact: "الاتصال والطلب",
@@ -139,6 +140,7 @@ export function Footer() {
   const params = useParams();
   const lang = (params?.lang as string) || "en";
   const t = footerTranslations[lang] || footerTranslations.en;
+  const pagesUi = getPagesUi(lang);
 
   return (
     <footer className="bg-[#F1EBE1] text-[#2A211C] pt-16 pb-12">
@@ -171,6 +173,18 @@ export function Footer() {
                   {t.home}
                 </Link>
               </li>
+              <li>
+                <Link href={`/${lang}/products/`} className="hover:text-[#284B35] transition-colors">
+                  {pagesUi.products}
+                </Link>
+              </li>
+              {SOLUTION_SLUGS.map((slug) => (
+                <li key={slug}>
+                  <Link href={`/${lang}/${slug}/`} className="hover:text-[#284B35] transition-colors">
+                    {pagesUi.solutions[slug]}
+                  </Link>
+                </li>
+              ))}
               <li>
                 <Link href={`/${lang}/about/`} className="hover:text-[#284B35] transition-colors">
                   {t.about}

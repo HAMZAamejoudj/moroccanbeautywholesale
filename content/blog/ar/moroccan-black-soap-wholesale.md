@@ -12,6 +12,7 @@ excerpt: "الصابون الأسود هو الخطوة الأولى في كل �
 coverImage: "Own photo: jar of black soap paste next to a kessa glove on a hammam tile background"
 coverAlt: "معجون الصابون الأسود المغربي وقفاز الكيسة لطقوس الحمام"
 related: ["hammam-kit-hotels-spas", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 الصابون الأسود المغربي، *savon beldi*، هو أول خطوة في الحمام التقليدي. لا يشبه الصابون العادي: معجون ناعم بني داكن، قوامه قريب من العسل الكثيف. للسبا والحمامات ومتاجر المنتجات المغربية، من أسهل المنتجات شرحاً وأكثرها إعادة طلباً.
@@ -54,6 +55,8 @@ related: ["hammam-kit-hotels-spas", "rhassoul-clay-guide"]
 
 يُباع أفضل عند شرح الطقس: بطاقة بالخطوات أو فيdeo قصير. ربطه بقفاز الكيسة يرفع قيمة الطلب.
 
+*هل أنت جاهز للطلب؟ اطّلع على صفحة [الصابون البلدي بالجملة](/products/moroccan-black-soap/)، أو اقرأ عن [فوائد الصابون البلدي وطريقة استعماله](/benefits/moroccan-black-soap/).*
+
 ## FAQ
 
 ### هل هو نفس African black soap؟
@@ -70,4 +73,4 @@ related: ["hammam-kit-hotels-spas", "rhassoul-clay-guide"]
 
 ---
 
-**تبني عرض حمام؟** اقرأ دليل [مجموعة الحمام](/blog/hammam-kit-hotels-spas) أو اطلب قائمة الأسعار.
+**تبني عرض حمام؟** اقرأ دليل [مجموعة الحمام](/blog/hammam-kit-hotels-spas) أو اطلب منا الأسعار والأحجام.

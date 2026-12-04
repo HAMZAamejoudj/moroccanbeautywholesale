@@ -10,7 +10,10 @@ export function LanguageSwitcher() {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const currentLang = pathname.split("/")[1] || "en";
+  const LOCALES = ["en", "fr", "ar"];
+  const firstSegment = pathname.split("/")[1] ?? "";
+  // Un-prefixed entry URLs ("/", "/about/") serve the English pages
+  const currentLang = LOCALES.includes(firstSegment) ? firstSegment : "en";
 
   const languages = [
     { code: "en" as const, label: "English" },
@@ -21,12 +24,17 @@ export function LanguageSwitcher() {
   const handleLanguageChange = (lang: string) => {
     if (lang === currentLang) return;
     
+    // Remember the choice for one year: the server sends "/" visitors to this language next time
+    // (cookie read by .htaccess / vercel.json, so there is no client-side flash or extra page).
+    document.cookie = `NEXT_LOCALE=${lang}; path=/; max-age=31536000; samesite=lax`;
+
     const segments = pathname.split("/");
-    segments[1] = lang;
-    const newPath = segments.join("/");
-    
+    if (LOCALES.includes(segments[1])) segments[1] = lang;
+    else segments.splice(1, 0, lang); // "/about/" -> "/fr/about/"
+    const newPath = segments.join("/").replace(/\/{2,}/g, "/");
+
     setIsOpen(false);
-    router.push(newPath);
+    router.push(newPath.endsWith("/") ? newPath : `${newPath}/`);
   };
 
   useEffect(() => {

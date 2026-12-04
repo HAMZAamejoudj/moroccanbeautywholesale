@@ -12,6 +12,7 @@ excerpt: "Cosmétique ou culinaire, déodorisée ou traditionnelle, en verre ou 
 coverImage: "Own photo: argan oil dropper bottles on a table in the Agadir workshop, no third-party labels"
 coverAlt: "Flacons compte-gouttes d'huile d'argan prêts pour la vente en gros"
 related: ["importing-moroccan-cosmetics", "private-label-moroccan-cosmetics"]
+updated: "2026-12-04"
 ---
 
 L'huile d'argan est le produit que la plupart des gens associent en premier au « beauty marocain ». Elle se vend bien en concept stores, spas et boutiques en ligne, et les clients connaissent déjà le nom. Cette popularité explique aussi pourquoi le marché regorge d'huiles diluées, vieilles ou mal étiquetées. Ce guide explique quoi vérifier lors d'un achat en gros, pour que l'huile sur votre rayon soit celle que vos clients attendent.
@@ -76,6 +77,8 @@ Gardez l'huile au frais, à l'abri de la lumière et de la chaleur. Bien fermée
 
 Achetez de l'huile cosmétique (pas culinaire), choisissez traditionnelle ou déodorisée selon vos clients, méfiez-vous des prix trop bas, et demandez toujours COA et numéro de lot. Commencez petit, observez ce qui se vend, puis recommandez.
 
+*Prêt à commander ? Formats, minimum de commande et étiquette personnalisée sont sur notre page [huile d'argan cosmétique en gros](/products/argan-oil/). Pour l'ingrédient lui-même, lisez [les bienfaits de l'huile d'argan](/benefits/argan-oil/).*
+
 ## FAQ
 
 ### Quelle est la commande minimum pour l'huile d'argan en gros ?
@@ -92,4 +95,4 @@ Demandez un COA du lot, vérifiez que l'INCI ne liste que Argania Spinosa Kernel
 
 ---
 
-**Prêt à proposer l'huile d'argan ?** Demandez notre liste de prix ou écrivez-nous sur WhatsApp. Nous répondons sous 24 h les jours ouvrables.
+**Prêt à proposer l'huile d'argan ?** Demandez-nous tarifs et formats ou écrivez-nous sur WhatsApp. Nous répondons sous 24 h les jours ouvrables.

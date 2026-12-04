@@ -14,6 +14,7 @@ interface ProductItem {
   image: string;
   guideSlug?: string;
   guideLinkLabel?: string;
+  productSlug?: string;
 }
 
 interface ReadyToSellProductsProps {
@@ -100,6 +101,8 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
               const guideHref = item.guideSlug
                 ? `/${lang}/blog/${item.guideSlug}/`
                 : null;
+              const productHref = item.productSlug ? `/${lang}/products/${item.productSlug}/` : null;
+              const imageHref = productHref ?? guideHref;
               // Accessible name starts with the visible link text (WCAG 2.5.3)
               const priceLabel = `${dict.cta}: ${item.name}`;
               const waLabel =
@@ -116,8 +119,8 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
                 className="group flex flex-col rounded-2xl border border-[#E3DACD] bg-[#FAF7F2] overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#284B35]/40"
               >
                 {/* Visual Image Header */}
-                {guideHref ? (
-                  <Link href={guideHref} className="relative aspect-[4/3] w-full bg-[#F1EBE1] overflow-hidden border-b border-[#E3DACD] block">
+                {imageHref ? (
+                  <Link href={imageHref} tabIndex={-1} aria-hidden="true" className="relative aspect-[4/3] w-full bg-[#F1EBE1] overflow-hidden border-b border-[#E3DACD] block">
                     <Image
                       src={item.image}
                       alt={item.name}
@@ -143,9 +146,15 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
                 {/* Card Body */}
                 <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between bg-white">
                   <div>
-                    <p className="font-serif text-[22px] sm:text-[23px] font-bold text-[#2A211C] group-hover:text-[#284B35] transition-colors leading-snug mb-3.5">
-                      {item.name}
-                    </p>
+                    <h3 className="font-serif text-[22px] sm:text-[23px] font-bold text-[#2A211C] group-hover:text-[#284B35] transition-colors leading-snug mb-3.5">
+                      {productHref ? (
+                        <Link href={productHref} className="hover:underline underline-offset-4">
+                          {item.name}
+                        </Link>
+                      ) : (
+                        item.name
+                      )}
+                    </h3>
 
                     <div className="space-y-2.5 mb-6 pb-4 border-b border-[#E3DACD]/70 text-[14px] text-[#5E534B] leading-relaxed">
                       <p>
@@ -240,9 +249,18 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
                             className="absolute inset-0 h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
                           />
                         </div>
-                        <span className="font-serif text-[18px] sm:text-[19px] font-bold text-[#2A211C] group-hover:text-[#284B35] transition-colors block">
-                          {item.name}
-                        </span>
+                        {item.productSlug ? (
+                          <Link
+                            href={`/${lang}/products/${item.productSlug}/`}
+                            className="font-serif text-[18px] sm:text-[19px] font-bold text-[#2A211C] group-hover:text-[#284B35] transition-colors block hover:underline underline-offset-4"
+                          >
+                            {item.name}
+                          </Link>
+                        ) : (
+                          <span className="font-serif text-[18px] sm:text-[19px] font-bold text-[#2A211C] group-hover:text-[#284B35] transition-colors block">
+                            {item.name}
+                          </span>
+                        )}
                       </div>
                     </td>
 
@@ -284,6 +302,13 @@ export function ReadyToSellProducts({ dict, lang }: ReadyToSellProductsProps) {
           </div>
 
           <div className="flex flex-wrap items-center gap-3.5">
+            <Link
+              href={`/${lang}/products/`}
+              className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-lg border border-[#284B35]/30 bg-white text-[#284B35] text-[15px] font-medium transition-colors hover:border-[#284B35]"
+            >
+              {lang === "ar" ? "الكتالوج الكامل" : lang === "fr" ? "Voir tout le catalogue" : "See the full catalog"}
+              <ArrowIcon className="w-4 h-4" />
+            </Link>
             <Link
               href={`/${lang}/contact/`}
               className="inline-flex items-center justify-center h-12 px-7 rounded-lg bg-[#284B35] hover:bg-[#1E3827] text-white text-[15px] font-medium transition-colors shadow-sm"

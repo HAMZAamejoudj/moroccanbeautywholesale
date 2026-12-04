@@ -9,7 +9,18 @@ interface TocItem {
 }
 
 /** Desktop: sticky side list with active-section highlight. Mobile: collapsible block above the content. */
-export function TableOfContents({ items, title, variant }: { items: TocItem[]; title: string; variant: "mobile" | "desktop" }) {
+export function TableOfContents({
+  items,
+  title,
+  variant,
+  sticky = true,
+}: {
+  items: TocItem[];
+  title: string;
+  variant: "mobile" | "desktop";
+  /** Set false when the parent sidebar is already sticky (avoids the list sliding over sibling blocks). */
+  sticky?: boolean;
+}) {
   const [active, setActive] = useState(items[0]?.id ?? "");
 
   useEffect(() => {
@@ -66,7 +77,7 @@ export function TableOfContents({ items, title, variant }: { items: TocItem[]; t
   }
 
   return (
-    <aside className="sticky top-32 hidden lg:block">
+    <aside className={`hidden lg:block ${sticky ? "sticky top-32" : ""}`}>
       <nav aria-label={title}>
         <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-warm-secondary">{title}</p>
         {list}

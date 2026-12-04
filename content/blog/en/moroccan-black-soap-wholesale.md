@@ -12,6 +12,7 @@ excerpt: "Black soap is the first step of every Moroccan hammam. Here is what it
 coverImage: "Own photo: jar of black soap paste next to a kessa glove on a hammam tile background"
 coverAlt: "Moroccan black soap paste and kessa glove for a hammam ritual"
 related: ["hammam-kit-hotels-spas", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 Moroccan black soap, called *savon beldi* in Morocco, is the first step of the traditional hammam. It doesn't look like soap at all: it is a soft, dark brown paste with a texture close to thick honey. For spas, hammams and shops that sell Moroccan products, it is one of the easiest products to explain and one of the most reordered.
@@ -58,6 +59,8 @@ Black soap should be stored with the lid closed, away from water and heat. Water
 
 Black soap sells best when customers understand the ritual. A small card with the four steps above, or a short video on your product page, makes a real difference. Pairing it with a kessa glove in the same listing or on the same shelf usually increases the order value.
 
+*Ready to order? See our [Moroccan black soap wholesale page](/products/moroccan-black-soap/), or read about [black soap benefits and how to use it](/benefits/moroccan-black-soap/).*
+
 ## FAQ
 
 ### Is Moroccan black soap the same as African black soap?
@@ -74,4 +77,4 @@ Yes, private label is available from 50 pieces. See [how private label works](/b
 
 ---
 
-**Building a hammam offer?** Read our guide to [creating a hammam kit](/blog/hammam-kit-hotels-spas), or request our price list to see all black soap versions and sizes.
+**Building a hammam offer?** Read our guide to [creating a hammam kit](/blog/hammam-kit-hotels-spas), or ask us for prices and formats: we send current black soap versions and sizes on request.
