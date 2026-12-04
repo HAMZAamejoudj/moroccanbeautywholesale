@@ -89,4 +89,4 @@ It depends on the products, quantities and packaging. Ask us for a timeline with
 
 ---
 
-**Ready to start your brand?** Tell us which products you have in mind on WhatsApp, or request our price list.
+**Ready to start your brand?** Tell us which products you have in mind on WhatsApp, or ask us for prices and formats.

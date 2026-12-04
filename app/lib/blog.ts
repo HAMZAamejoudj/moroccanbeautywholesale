@@ -1,13 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { unified } from "unified";
-import remarkParse from "remark-parse";
-import remarkGfm from "remark-gfm";
-import remarkRehype from "remark-rehype";
-import rehypeSlug from "rehype-slug";
-import rehypeStringify from "rehype-stringify";
-import { visit } from "unist-util-visit";
+import { renderMarkdown } from "./markdown";
 
 export type Locale = "en" | "fr" | "ar";
 export const LOCALES: Locale[] = ["en", "fr", "ar"];
@@ -56,36 +50,8 @@ export const slugify = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
-/** Rewrites internal /blog/... links so they keep the current locale prefix. */
-function rehypeLocaleLinks(lang: Locale) {
-  return () => (tree: any) => {
-    visit(tree, "element", (node: any) => {
-      // A paragraph made entirely of italic text is an editorial note
-      if (node.tagName === "p" && node.children?.length === 1 && node.children[0].tagName === "em") {
-        node.properties = { ...node.properties, className: ["blog-note"] };
-        return;
-      }
-      if (node.tagName !== "a") return;
-      const href = node.properties?.href;
-      if (typeof href === "string" && href.startsWith("/blog")) {
-        const clean = href.replace(/\/+$/, "");
-        node.properties.href = `/${lang}${clean}/`;
-      }
-    });
-  };
-}
-
-async function render(markdown: string, lang: Locale): Promise<string> {
-  const file = await unified()
-    .use(remarkParse)
-    .use(remarkGfm)
-    .use(remarkRehype)
-    .use(rehypeSlug)
-    .use(rehypeLocaleLinks(lang))
-    .use(rehypeStringify)
-    .process(markdown);
-  return String(file);
-}
+/** Shared Markdown renderer: locale-prefixes internal links, scrollable tables, editorial notes. */
+const render = (markdown: string, lang: Locale) => renderMarkdown(markdown, lang);
 
 const stripMd = (s: string) =>
   s

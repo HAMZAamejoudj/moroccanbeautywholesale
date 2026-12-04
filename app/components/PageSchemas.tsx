@@ -14,8 +14,8 @@ const homeLabels: Record<string, string> = { en: "Home", fr: "Accueil", ar: "ا�
 
 const sectionNames = {
   en: { benefits: "Benefits", "private-label": "Private Label", contact: "Contact", blog: "Blog" },
-  fr: { benefits: "Avantages", "private-label": "Marque Blanche", contact: "Contact", blog: "Blog" },
-  ar: { benefits: "المزايا", "private-label": "علامة خاصة", contact: "اتصل بنا", blog: "المدونة" },
+  fr: { benefits: "Bienfaits", "private-label": "Marque Blanche", contact: "Contact", blog: "Blog" },
+  ar: { benefits: "الفوائد", "private-label": "علامة خاصة", contact: "اتصل بنا", blog: "المدونة" },
 } as const;
 
 export function PageSchemas({ lang, website, section, faq }: PageSchemasProps) {

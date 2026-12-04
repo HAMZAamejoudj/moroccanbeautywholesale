@@ -213,3 +213,13 @@
   font-weight: 700;
   color: #2A211C;
 }
+
+/* Markdown tables scroll horizontally on small screens */
+.blog-prose .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.blog-prose .table-scroll table { min-width: 520px; }
+
+/* Homepage hero carousel: active slide progress (the animation itself drives autoplay) */
+@keyframes hero-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}

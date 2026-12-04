@@ -7,6 +7,7 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { siteConfig } from "@/lib/siteConfig";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { getPagesUi } from "@/lib/pagesUi";
 
 const navTranslations: Record<
   string,
@@ -31,7 +32,7 @@ const navTranslations: Record<
   },
   fr: {
     about: "À propos",
-    benefits: "Avantages",
+    benefits: "Bienfaits",
     privateLabel: "Marque Blanche",
     blog: "Blog",
     contact: "Contact",
@@ -40,7 +41,7 @@ const navTranslations: Record<
   },
   ar: {
     about: "من نحن",
-    benefits: "المزايا",
+    benefits: "الفوائد",
     privateLabel: "علامة خاصة",
     blog: "المدونة",
     contact: "اتصل بنا",
@@ -53,6 +54,7 @@ export function Header() {
   const params = useParams();
   const lang = (params?.lang as string) || "en";
   const t = navTranslations[lang] || navTranslations.en;
+  const pagesUi = getPagesUi(lang);
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -77,6 +79,18 @@ export function Header() {
 
           {/* Center Navigation (Desktop) */}
           <nav className="hidden lg:flex items-center gap-7 text-[15px] font-medium text-[#5E534B]">
+            <Link
+              href={`/${lang}/`}
+              className="hover:text-[#2A211C] transition-colors py-2"
+            >
+              {lang === "ar" ? "الرئيسية" : lang === "fr" ? "Accueil" : "Home"}
+            </Link>
+            <Link
+              href={`/${lang}/products/`}
+              className="hover:text-[#2A211C] transition-colors py-2"
+            >
+              {pagesUi.products}
+            </Link>
             <Link
               href={`/${lang}/about/`}
               className="hover:text-[#2A211C] transition-colors py-2"
@@ -173,6 +187,13 @@ export function Header() {
                   className="py-2 hover:text-[#284B35]"
                 >
                   {lang === "ar" ? "الرئيسية" : lang === "fr" ? "Accueil" : "Home"}
+                </Link>
+                <Link
+                  href={`/${lang}/products/`}
+                  onClick={() => setMobileOpen(false)}
+                  className="py-2 hover:text-[#284B35]"
+                >
+                  {pagesUi.products}
                 </Link>
                 <Link
                   href={`/${lang}/about/`}

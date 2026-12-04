@@ -71,4 +71,4 @@ Selon produits, quantités et packaging — demandez un planning avec le devis.
 
 ---
 
-**Prêt à lancer votre marque ?** Dites-nous vos produits sur WhatsApp ou demandez la liste de prix.
+**Prêt à lancer votre marque ?** Dites-nous vos produits sur WhatsApp ou demandez-nous tarifs et formats.

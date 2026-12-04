@@ -12,6 +12,7 @@ excerpt: "Un kit hammam transforme quelques produits simples en expérience. Que
 coverImage: "Own photo: hammam kit laid out on a towel (black soap, kessa glove, rhassoul, rose water, argan oil)"
 coverAlt: "Kit hammam marocain avec savon noir, kessa, rhassoul et huile d'argan"
 related: ["moroccan-black-soap-wholesale", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 Un kit hammam marocain regroupe les produits du rituel traditionnel. Pour un hôtel, c'est un amenity mémorable. Pour un spa, la base d'un soin signature. Pour une boutique, un cadeau qui se vend tout seul. L'enjeu : bonnes tailles et explication claire du rituel.
@@ -58,6 +59,8 @@ Carte simple :
 ## Commander en gros
 
 Commande **mixte** naturelle : savon noir, kessa, rhassoul, eaux florales, argan dès 50 pièces. [Marque blanche](/blog/private-label-moroccan-cosmetics) possible.
+
+*Prêt à commander ? Consultez notre page [kit hammam en gros](/products/hammam-kit/), ainsi que nos pages dédiées aux [spas et hammams](/spa-hammam-supplies/) et aux [hôtels et riads](/hotel-amenities/).*
 
 ## FAQ
 

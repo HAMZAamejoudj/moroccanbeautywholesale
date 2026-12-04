@@ -16,6 +16,12 @@ const covers = {
   "private-label-moroccan-cosmetics": { src: "private-label-hero-jars.webp", crop: { left: 0, top: 300, width: 1600, height: 900 } },
   "hammam-kit-hotels-spas": { src: "products/moroccan-hammam-kit.webp", crop: { left: 0, top: 290, width: 900, height: 506 } },
   "importing-moroccan-cosmetics": { src: "about-factory-line.webp", crop: { left: 250, top: 120, width: 1000, height: 563 } },
+  "choose-moroccan-cosmetics-supplier": { src: "about-factory-1.webp", resize: { width: 1280, height: 720, fit: "cover" } },
+  "argan-oil-vs-prickly-pear-seed-oil": { src: "benefits-prickly-pear.webp", resize: { width: 1280, height: 720, fit: "cover" } },
+  "cosmetic-product-documents-explained": { src: "about-factory-2.webp", resize: { width: 1280, height: 720, fit: "cover" } },
+  "moroccan-hammam-ritual-guide": { src: "audience-spas.webp", resize: { width: 1280, height: 720, fit: "cover" } },
+  "aker-fassi-nila-traditional-powders": { src: "benefits-blue-nila.webp", resize: { width: 1280, height: 720, fit: "cover" } },
+  "argan-oil-quality-check": { src: "about-manufacturing.webp", resize: { width: 1280, height: 720, fit: "cover" } },
   "rhassoul-clay-guide": {
     src: "blog-sources/rhassoul-clay-hero.jpg",
     resize: { width: 1280, height: 720, fit: "cover", position: "left" },
@@ -28,7 +34,10 @@ const placeholderSvg = (w, h) => `<svg xmlns="http://www.w3.org/2000/svg" width=
 <g fill="none" stroke="#284B35" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(640 360)">
 <path d="M-90 40 Q-90 -40 0 -60 Q90 -40 90 40 Q90 80 0 80 Q-90 80 -90 40Z"/><path d="M-60 -10 Q0 20 60 -10"/></g></svg>`;
 
+// Existing covers are kept as they are; pass --force to rebuild all.
+const force = process.argv.includes("--force");
 for (const [slug, c] of Object.entries(covers)) {
+  if (!force && fs.existsSync(path.join(out, `${slug}.webp`)) && fs.existsSync(path.join(out, `${slug}-og.jpg`))) continue;
   let base;
   if (c.placeholder) {
     base = sharp(Buffer.from(placeholderSvg(1280, 720)));

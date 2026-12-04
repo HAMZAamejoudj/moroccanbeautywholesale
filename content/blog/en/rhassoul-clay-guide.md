@@ -12,6 +12,7 @@ excerpt: "Rhassoul is the Moroccan clay used in hammams for centuries. Learn how
 coverImage: "Moroccan wholesale beauty line with ghassoul powder jar"
 coverAlt: "Moroccan ghassoul clay powder jar with argan oil and black soap on a stainless steel counter"
 related: ["moroccan-black-soap-wholesale", "hammam-kit-hotels-spas"]
+updated: "2026-12-04"
 ---
 
 Rhassoul, also spelled *ghassoul*, is a natural clay mined in the Atlas Mountains of Morocco. It has been part of the hammam ritual for centuries, used to wash both skin and hair. Today it is a favourite of natural beauty shops and spas, because it is simple, versatile and easy to explain.
@@ -58,6 +59,8 @@ There is also a traditional **rhassoul with herbs**, prepared with plants and fl
 
 Keep rhassoul dry and closed, away from humidity. Customers should never put water into the main jar; mix only the amount needed in a separate bowl.
 
+*Ready to order? See our [rhassoul clay wholesale page](/products/rhassoul-clay/). For the mineral science and precautions, read [rhassoul clay benefits](/benefits/rhassoul-clay/).*
+
 ## FAQ
 
 ### Is rhassoul the same as ghassoul?
@@ -74,4 +77,4 @@ You can start from 50 pieces and combine rhassoul with black soap, kessa gloves 
 
 ---
 
-**Adding rhassoul to your range?** Request our price list to see the available forms and sizes, or ask us on WhatsApp.
+**Adding rhassoul to your range?** Ask us for prices and formats: we send the available forms and sizes on request, or ask us on WhatsApp.

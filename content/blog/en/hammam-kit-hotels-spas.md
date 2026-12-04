@@ -12,6 +12,7 @@ excerpt: "A hammam kit turns a few simple products into an experience. Here is w
 coverImage: "Own photo: hammam kit laid out on a towel (black soap, kessa glove, rhassoul, rose water, argan oil)"
 coverAlt: "Moroccan hammam kit with black soap, kessa glove, rhassoul and argan oil"
 related: ["moroccan-black-soap-wholesale", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 A Moroccan hammam kit brings together the few products used in a traditional hammam. For a hotel, it is a memorable amenity. For a spa, it is the base of a signature treatment. For a shop, it is an easy gift that explains itself. The products are simple; what makes the kit work is choosing the right sizes and presenting the ritual clearly.
@@ -60,6 +61,8 @@ Customers who know how to use the kit enjoy it more, and come back. Include a si
 ## Ordering a hammam kit wholesale
 
 Because a kit combines several products, a **mixed order** is the natural way to start. At Moroccan Beauty Wholesale, you can combine black soap, kessa gloves, rhassoul, floral waters and argan oil in one order from 50 pieces. You can also put your own name on the products with [private label](/blog/private-label-moroccan-cosmetics).
+
+*Ready to order? See our [Moroccan hammam kit wholesale page](/products/hammam-kit/), and the dedicated pages for [spas and hammams](/spa-hammam-supplies/) and [hotels and riads](/hotel-amenities/).*
 
 ## FAQ
 

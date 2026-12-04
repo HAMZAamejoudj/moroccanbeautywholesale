@@ -12,6 +12,7 @@ excerpt: "La rhassoul est l'argile marocaine du hammam depuis des siècles. Comm
 coverImage: "Gamme beauté marocaine en gros avec pot de poudre ghassoul"
 coverAlt: "Pot de poudre ghassoul avec huile d'argan et savon noir sur un comptoir inox"
 related: ["moroccan-black-soap-wholesale", "hammam-kit-hotels-spas"]
+updated: "2026-12-04"
 ---
 
 Rhassoul, ou *ghassoul*, est une argile naturelle extraite dans le Moyen Atlas marocain. Elle fait partie du hammam depuis des siècles, pour la peau et les cheveux. Aujourd'hui, les boutiques naturelles et les spas l'adoptent : simple, polyvalente, facile à expliquer.
@@ -51,6 +52,8 @@ Riche en magnésium et silice, elle apparaît souvent en INCI comme **Moroccan L
 
 Au sec, bien fermé. Ne jamais mettre d'eau dans le pot principal ; mélanger seulement la quantité nécessaire à part.
 
+*Prêt à commander ? Consultez notre page [ghassoul en gros](/products/rhassoul-clay/). Pour la composition et les précautions, lisez [les bienfaits du ghassoul](/benefits/rhassoul-clay/).*
+
 ## FAQ
 
 ### Rhassoul = ghassoul ?
@@ -67,4 +70,4 @@ Dès 50 pièces, combinable avec savon noir, kessa, etc.
 
 ---
 
-**Vous ajoutez la rhassoul ?** Demandez notre liste de prix ou écrivez-nous sur WhatsApp.
+**Vous ajoutez la rhassoul ?** Demandez-nous tarifs et formats ou écrivez-nous sur WhatsApp.

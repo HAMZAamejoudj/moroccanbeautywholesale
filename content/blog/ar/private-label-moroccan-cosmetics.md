@@ -71,4 +71,4 @@ related: ["importing-moroccan-cosmetics", "wholesale-argan-oil-guide"]
 
 ---
 
-**مستعد لإطلاق علامتك؟** أخبرنا بالمنتجات على WhatsApp أو اطلب قائمة الأسعار.
+**مستعد لإطلاق علامتك؟** أخبرنا بالمنتجات على WhatsApp أو اطلب منا الأسعار والأحجام.

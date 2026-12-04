@@ -155,21 +155,21 @@
         "id": "rhassoul-clay",
         "title": "Rhassoul Clay Benefits",
         "chipLabel": "Rhassoul Clay",
-        "description": "Rhassoul Clay, also called Ghassoul, is a natural mineral clay harvested from the Atlas Mountains. Known for its absorbent and mineral-rich composition, it is a staple in Moroccan hammam rituals.",
-        "usage": "Ideal in face masks, hair masks, or full-body scrubs when mixed with rose water or argan oil.",
-        "image": "/images/ingredients/rhassoul-clay.webp",
+        "description": "Rhassoul (ghassoul) is a magnesium-rich clay mined in Morocco's Middle Atlas and used for centuries in the hammam to wash skin and hair. Mixed with water it forms a soft paste that absorbs excess oil.",
+        "usage": "Mix 1–2 tablespoons with water or rose water into a smooth paste, apply for 5–10 minutes, then rinse. Avoid the eyes; it can feel drying on dry skin or hair.",
+        "image": "/images/benefits-rhassoul-clay.webp",
         "benefits": [
           {
-            "title": "Purifies",
-            "desc": "Helps remove impurities and excess oils from the skin."
+            "title": "Gentle cleansing",
+            "desc": "Lifts away excess oil and impurities without soap."
           },
           {
-            "title": "Balances",
-            "desc": "Regulates sebum production, making it suitable for oily and combination skin types."
+            "title": "Face and hair mask",
+            "desc": "Used as a face mask and as a traditional hair wash."
           },
           {
-            "title": "Refines Skin Texture",
-            "desc": "Tightens pores, smooths rough patches, and promotes a glowing complexion."
+            "title": "Smooth-feeling skin",
+            "desc": "Leaves skin feeling clean and soft after rinsing."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -179,21 +179,21 @@
         "id": "prickly-pear",
         "title": "Prickly Pear Seed Oil Benefits",
         "chipLabel": "Prickly Pear Seed Oil",
-        "description": "Prickly Pear Seed Oil, cold-pressed from the seeds of the Opuntia cactus, is a highly prized Moroccan ingredient due to its high vitamin E and essential fatty acid content.",
-        "usage": "Can be applied topically to skin, hair, and nails, or incorporated into serums and facial oils.",
-        "image": "/images/ingredients/prickly-pear-oil.webp",
+        "description": "Prickly pear seed oil is pressed from the tiny seeds of the Opuntia fruit. Yields are very low, which makes it one of the rarer cosmetic oils. It is rich in linoleic acid and has a light, fast-absorbing feel.",
+        "usage": "Apply 2–3 drops to clean, slightly damp skin, alone or mixed into a cream. Store away from light and heat: it oxidises faster than argan oil.",
+        "image": "/images/benefits-prickly-pear.webp",
         "benefits": [
           {
-            "title": "Hydration",
-            "desc": "Intensely moisturizes dry and sensitive skin."
+            "title": "Light texture",
+            "desc": "Absorbs quickly, which suits face oils and serums."
           },
           {
-            "title": "Hair Growth",
-            "desc": "Nourishes scalp and promotes stronger hair follicles."
+            "title": "Helps skin feel moisturised",
+            "desc": "An emollient oil that softens dry areas."
           },
           {
-            "title": "Nail Strengthening",
-            "desc": "Helps prevent brittleness and improves nail resilience."
+            "title": "Premium positioning",
+            "desc": "A rare oil that suits small, high-value retail formats."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -203,21 +203,21 @@
         "id": "blue-nila",
         "title": "Blue Nila Benefits",
         "chipLabel": "Blue Nila",
-        "description": "Blue Nila is a natural plant-based powder traditionally used for its soothing and brightening properties. Derived from henna leaves processed differently than hair henna, it is popular in skincare formulations.",
-        "usage": "Often blended into masks, scrubs, or creams for a natural radiance boost.",
-        "image": "/images/ingredients/nila-powder.webp",
+        "description": "Blue nila is a traditional Saharan and Moroccan beauty powder, usually linked to indigo plants (Indigofera). It is mixed into black soap or masks in the hammam. Its traditional reputation for a brighter-looking complexion has not been confirmed by studies.",
+        "usage": "Mix a little powder with black soap, yogurt or water, apply as a short mask and rinse well. Patch test first: it can stain skin, nails and towels.",
+        "image": "/images/benefits-blue-nila.webp",
         "benefits": [
           {
-            "title": "Radiance",
-            "desc": "Brightens dull skin and restores natural glow."
+            "title": "Traditional hammam mask",
+            "desc": "Used for generations with black soap during the hammam ritual."
           },
           {
-            "title": "Clarity",
-            "desc": "Helps even out skin tone and reduce hyperpigmentation."
+            "title": "Colour and ritual",
+            "desc": "Its deep blue colour makes a striking, easy-to-explain product for shops and spas."
           },
           {
-            "title": "Calmness",
-            "desc": "Soothes irritated or inflamed skin."
+            "title": "Simple to use",
+            "desc": "A small amount mixed into a paste; rinse thoroughly to avoid staining."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -227,21 +227,21 @@
         "id": "aker-fassi",
         "title": "Aker Fassi Benefits",
         "chipLabel": "Aker Fassi",
-        "description": "Aker Fassi, crafted from poppy petals and pomegranate rind, is a traditional Moroccan pigment and skincare ingredient. Known for its mild exfoliating and brightening properties, it also adds a natural blush to cosmetics.",
-        "usage": "Can be used in facial masks, scrubs, or infused into cosmetic products.",
-        "image": "/images/ingredients/aker-fassi.webp",
+        "description": "Aker fassi is a traditional Moroccan cheek and lip tint, commonly described as made from poppy petals and pomegranate peel; recipes vary. It is valued for colour rather than proven skin benefits.",
+        "usage": "Moisten with a drop of water or oil and dab onto lips or cheeks. Patch test first and check colourant rules in your market before resale.",
+        "image": "/images/benefits-aker-fassi.webp",
         "benefits": [
           {
-            "title": "Natural Colorant",
-            "desc": "Adds gentle pink tones to skincare and cosmetic formulations."
+            "title": "Natural-looking colour",
+            "desc": "Gives lips and cheeks a soft red-pink tint."
           },
           {
-            "title": "Antioxidant Properties",
-            "desc": "Rich in polyphenols that protect and nourish the skin."
+            "title": "Moroccan tradition",
+            "desc": "A heritage beauty product with a story customers enjoy."
           },
           {
-            "title": "Exfoliating and Soothing",
-            "desc": "Lightly buffs skin while calming irritation."
+            "title": "Gift-friendly",
+            "desc": "Small terracotta pots make an attractive shop or gift item."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -251,25 +251,21 @@
         "id": "argan-oil",
         "title": "Argan Oil Benefits",
         "chipLabel": "Argan Oil",
-        "description": "Argan Oil is often referred to as “liquid gold” due to its incredible versatility and nutrient density. Extracted from the kernels of the Argan tree native to southwestern Morocco, this oil is rich in vitamin E, fatty acids, and antioxidants.",
-        "usage": "Can be applied directly to skin, mixed into creams and serums, or added to hair treatments for maximum nourishment.",
-        "image": "/images/ingredients/argan-oil.webp",
+        "description": "Cosmetic argan oil is pressed from the unroasted kernels of the argan tree, which grows almost only in south-west Morocco. It is rich in oleic and linoleic acids and vitamin E.",
+        "usage": "Apply a few drops to skin, hair ends or nails, or mix into a cream. Patch test first, and ask a doctor if you have a nut allergy.",
+        "image": "/images/about-manufacturing.webp",
         "benefits": [
           {
-            "title": "Moisturizes Skin",
-            "desc": "Deeply hydrates without leaving a greasy residue, ideal for dry and sensitive skin."
+            "title": "Helps skin feel moisturised",
+            "desc": "Softens dry skin without a heavy feel."
           },
           {
-            "title": "Hair Strengthening",
-            "desc": "Reduces frizz, strengthens hair shafts, and enhances shine."
+            "title": "Smoother-looking hair",
+            "desc": "Adds shine and reduces the look of frizz on the ends."
           },
           {
-            "title": "Softening",
-            "desc": "Helps keep skin soft and supple."
-          },
-          {
-            "title": "UV Protection",
-            "desc": "Provides mild protection against environmental stressors and sun damage."
+            "title": "Versatile",
+            "desc": "Face, body, hair and nails: one oil, many uses."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -279,25 +275,21 @@
         "id": "black-soap",
         "title": "Moroccan Black Soap Benefits",
         "chipLabel": "Black Soap",
-        "description": "Moroccan Black Soap (Beldi Soap) is a staple in traditional hammams. Made from olive oil and crushed olives, it is rich in vitamin E and saponins.",
-        "usage": "Apply as a full-body soap during a hammam, leave for 5–10 minutes, then rinse for smooth, glowing skin.",
-        "image": "/images/ingredients/beldi-black-soap.webp",
+        "description": "Moroccan black soap (savon beldi) is a soft olive-based soap used at the start of the hammam ritual. It is applied to damp skin, left for a few minutes, then rinsed before the kessa glove.",
+        "usage": "Apply a small amount to damp skin in a warm bathroom, leave for 5–10 minutes, rinse, then exfoliate with a kessa glove. Avoid the eyes; like all soaps it can dry sensitive skin.",
+        "image": "/images/products/moroccan-black-soap.webp",
         "benefits": [
           {
-            "title": "Deep Cleansing",
-            "desc": "Removes dirt, dead cells, and impurities effectively."
+            "title": "Traditional hammam cleanser",
+            "desc": "Cleanses the body as the first step of the ritual."
           },
           {
-            "title": "Exfoliates Naturally",
-            "desc": "Smooths rough skin without causing irritation."
+            "title": "Prepares for exfoliation",
+            "desc": "Softens the skin before the kessa glove."
           },
           {
-            "title": "Moisturizes",
-            "desc": "Balances hydration while cleansing."
-          },
-          {
-            "title": "Acne and Skin Tone",
-            "desc": "Helps reduce blemishes and uneven pigmentation."
+            "title": "Easy to explain",
+            "desc": "A simple, well-known product for spas and shops."
           }
         ],
         "keyBenefitsLabel": "Key Benefits",
@@ -698,8 +690,65 @@
         "Minimum order: 50 pieces",
         "Mixed orders welcome",
         "Reply within 24 hours",
-        "Factory in Agadir"
-      ]
+        "Manufactured in Marrakech"
+      ],
+      "slides": [
+        {
+          "id": "wholesale",
+          "eyebrow": "Moroccan beauty wholesale",
+          "headline": "Authentic Moroccan Beauty. Ready for Your Business.",
+          "description": "Discover authentic Moroccan beauty products, professionally packed and ready to sell. Build your collection with wholesale orders starting from 50 pieces.",
+          "primary": {
+            "label": "Explore Our Products",
+            "href": "/products/"
+          },
+          "secondary": {
+            "label": "Request the Price List",
+            "href": "/contact/"
+          },
+          "imageAlt": "Labelled Moroccan beauty products: black soap, ghassoul powder, nila mask, argan oil and shea butter jars and bottles"
+        },
+        {
+          "id": "private-label",
+          "eyebrow": "Your logo. Your brand.",
+          "headline": "Your Brand. Moroccan Beauty Expertise.",
+          "description": "Bring your brand to life with authentic Moroccan beauty products and personalized labeling, starting from 50 pieces.",
+          "primary": {
+            "label": "Discover Private Label",
+            "href": "/private-label/"
+          },
+          "secondary": {
+            "label": "Discuss Your Project",
+            "href": "/contact/"
+          },
+          "imageAlt": "Moroccan kessa gloves in four colours, each with a band ready for your logo"
+        },
+        {
+          "id": "hammam",
+          "eyebrow": "Beauty solutions for professionals",
+          "headline": "Bring the Moroccan Beauty Ritual to Your Business.",
+          "description": "Discover authentic Moroccan beauty essentials for spas, hammams, hotels, beauty shops and online retailers.",
+          "primary": {
+            "label": "Explore Our Collection",
+            "href": "/spa-hammam-supplies/"
+          },
+          "secondary": {
+            "label": "Request Our Price List",
+            "href": "/contact/"
+          },
+          "imageAlt": "Moroccan hammam set: labelled jars of black soap and ghassoul powder with a packed kessa glove"
+        }
+      ],
+      "controls": {
+        "region": "Featured",
+        "slide": "Slide",
+        "of": "of",
+        "prev": "Previous slide",
+        "next": "Next slide",
+        "pause": "Pause slideshow",
+        "play": "Play slideshow",
+        "goTo": "Go to slide"
+      }
     },
     "whoItsFor": {
       "title": "Who It's For",
@@ -709,24 +758,24 @@
           "id": "shops",
           "title": "Shops and concept stores",
           "description": "Moroccan beauty sells well next to home décor, tea and crafts. Ready-labelled products and gift sets in quantities a shop can actually move.",
-          "linkText": "Wholesale argan oil guide",
-          "href": "/blog/wholesale-argan-oil-guide/",
+          "linkText": "Wholesale for shops and online sellers",
+          "href": "/shops-online-sellers/",
           "image": "/images/audience-shops.webp"
         },
         {
           "id": "spas",
           "title": "Spas and hammams",
           "description": "Professional formats of black soap and ghassoul for treatments, kessa gloves by the pack, and retail sizes for your reception desk.",
-          "linkText": "Black soap guide for spas",
-          "href": "/blog/moroccan-black-soap-wholesale/",
+          "linkText": "Spa and hammam supplies",
+          "href": "/spa-hammam-supplies/",
           "image": "/images/audience-spas.webp"
         },
         {
           "id": "hotels",
           "title": "Hotels and riads",
           "description": "Argan oil, black soap and rose water for guest rooms and in-house spas - a small detail guests remember.",
-          "linkText": "Hammam kits for hotels",
-          "href": "/blog/hammam-kit-hotels-spas/",
+          "linkText": "Hotel and riad amenities",
+          "href": "/hotel-amenities/",
           "image": "/images/audience-hotels.webp"
         },
         {
@@ -751,9 +800,10 @@
           "name": "Argan oil (cosmetic)",
           "format": "On request",
           "popularWith": "Shops, online sellers, hotels",
-          "image": "/images/products/argan-oil-cosmetic.webp",
+          "image": "/images/products/argan-oil-dropper-bottles.webp",
           "guideSlug": "wholesale-argan-oil-guide",
-          "guideLinkLabel": "Wholesale argan oil guide"
+          "guideLinkLabel": "Wholesale argan oil guide",
+          "productSlug": "argan-oil"
         },
         {
           "name": "Moroccan black soap",
@@ -761,27 +811,31 @@
           "popularWith": "Spas, hammams, shops",
           "image": "/images/products/moroccan-black-soap.webp",
           "guideSlug": "moroccan-black-soap-wholesale",
-          "guideLinkLabel": "Black soap wholesale guide"
+          "guideLinkLabel": "Black soap wholesale guide",
+          "productSlug": "moroccan-black-soap"
         },
         {
           "name": "Ghassoul clay",
           "format": "On request",
           "popularWith": "Spas, shops",
-          "image": "/images/products/ghassoul-clay.webp",
+          "image": "/images/products/rhassoul-clay-powder.webp",
           "guideSlug": "rhassoul-clay-guide",
-          "guideLinkLabel": "Rhassoul clay guide"
+          "guideLinkLabel": "Rhassoul clay guide",
+          "productSlug": "rhassoul-clay"
         },
         {
           "name": "Rose water",
           "format": "On request",
           "popularWith": "Shops, online sellers",
-          "image": "/images/products/moroccan-rose-water.webp"
+          "image": "/images/products/rose-water-spray-bottles.webp",
+          "productSlug": "rose-water"
         },
         {
           "name": "Kessa exfoliating gloves",
           "format": "On request",
           "popularWith": "Spas, hammams, hotels",
-          "image": "/images/products/kessa-exfoliating-glove.webp"
+          "image": "/images/products/kessa-glove-custom-logo.webp",
+          "productSlug": "kessa-glove"
         },
         {
           "name": "Hammam kits",
@@ -789,7 +843,8 @@
           "popularWith": "Shops, gift buyers, hotels",
           "image": "/images/products/moroccan-hammam-kit.webp",
           "guideSlug": "hammam-kit-hotels-spas",
-          "guideLinkLabel": "Hammam kits guide"
+          "guideLinkLabel": "Hammam kits guide",
+          "productSlug": "hammam-kit"
         }
       ],
       "footerNote": "Ask for the price list to see current formats and prices.",

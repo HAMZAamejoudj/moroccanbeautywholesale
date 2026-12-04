@@ -12,6 +12,7 @@ excerpt: "Le savon noir est la première étape de chaque hammam marocain. Voici
 coverImage: "Own photo: jar of black soap paste next to a kessa glove on a hammam tile background"
 coverAlt: "Pâte de savon noir marocain et gant kessa pour le rituel hammam"
 related: ["hammam-kit-hotels-spas", "rhassoul-clay-guide"]
+updated: "2026-12-04"
 ---
 
 Le savon noir marocain, *savon beldi*, est la première étape du hammam traditionnel. Il ne ressemble pas à un savon classique : c'est une pâte souple, brun foncé, proche du miel épais. Pour spas, hammams et boutiques marocaines, c'est l'un des produits les plus simples à expliquer et les plus souvent recommandés.
@@ -54,6 +55,8 @@ Conserver le pot fermé, loin de l'eau et de la chaleur. Recommandez une cuillè
 
 Le savon noir se vend mieux quand le rituel est expliqué : une petite carte avec les quatre étapes ou une courte vidéo. L'associer au gant kessa augmente souvent le panier moyen.
 
+*Prêt à commander ? Consultez notre page [savon noir beldi en gros](/products/moroccan-black-soap/), ou lisez [les bienfaits du savon noir et son utilisation](/benefits/moroccan-black-soap/).*
+
 ## FAQ
 
 ### Le savon noir marocain est-il le même que l'African black soap ?
@@ -70,4 +73,4 @@ Oui, marque blanche dès 50 pièces. Voir [comment fonctionne la marque blanche]
 
 ---
 
-**Vous montez une offre hammam ?** Lisez notre guide [kit hammam](/blog/hammam-kit-hotels-spas) ou demandez la liste de prix.
+**Vous montez une offre hammam ?** Lisez notre guide [kit hammam](/blog/hammam-kit-hotels-spas) ou demandez-nous tarifs et formats.

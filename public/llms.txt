@@ -7,6 +7,11 @@
 - [Home](https://moroccanbeautywholesale.com/en/): Wholesale Moroccan beauty products, minimum order 50 pieces, mixed orders allowed.
 - [About](https://moroccanbeautywholesale.com/en/about/): Who we are, our factory in Agadir and how an order works.
 - [Benefits](https://moroccanbeautywholesale.com/en/benefits/): Moroccan cosmetic ingredients and what each one is used for.
+- [Products catalog](https://moroccanbeautywholesale.com/en/products/): Ready-to-sell argan oil, rosehip seed oil, eucalyptus massage oil, black soap, rhassoul clay, henna, rose water, blush oil, aker fassi clay pots, kessa gloves and hammam kits, grouped by category.
+- [Spa and hammam supplies](https://moroccanbeautywholesale.com/en/spa-hammam-supplies/): What spas, hammams and salons stock, and how a first order works.
+- [Hotel and riad amenities](https://moroccanbeautywholesale.com/en/hotel-amenities/): Moroccan products for guest bathrooms, turndown gifts and hotel spas.
+- [Shops and online sellers](https://moroccanbeautywholesale.com/en/shops-online-sellers/): Ready-to-sell products, bundles and custom labels for retail and e-commerce.
+- Ingredient guides: [argan oil](https://moroccanbeautywholesale.com/en/benefits/argan-oil/), [prickly pear seed oil](https://moroccanbeautywholesale.com/en/benefits/prickly-pear-seed-oil/), [black soap](https://moroccanbeautywholesale.com/en/benefits/moroccan-black-soap/), [rhassoul clay](https://moroccanbeautywholesale.com/en/benefits/rhassoul-clay/), [aker fassi](https://moroccanbeautywholesale.com/en/benefits/aker-fassi/), [nila powder](https://moroccanbeautywholesale.com/en/benefits/nila-powder/), [rose water](https://moroccanbeautywholesale.com/en/benefits/rose-water/), [rosehip seed oil](https://moroccanbeautywholesale.com/en/benefits/rosehip-seed-oil/), [eucalyptus massage oil](https://moroccanbeautywholesale.com/en/benefits/eucalyptus-massage-oil/), [henna](https://moroccanbeautywholesale.com/en/benefits/henna-powder/), [kessa glove](https://moroccanbeautywholesale.com/en/benefits/kessa-glove/).
 - [Private label](https://moroccanbeautywholesale.com/en/private-label/): Put your own brand on Moroccan cosmetics from 50 pieces.
 - [Blog](https://moroccanbeautywholesale.com/en/blog/): Buyer guides on argan oil, black soap, rhassoul, private label, hammam kits and importing.
 - [Contact](https://moroccanbeautywholesale.com/en/contact/): Request the price list or ask a question.
@@ -16,6 +21,11 @@
 - [Accueil](https://moroccanbeautywholesale.com/fr/): Produits de beauté marocains en gros, commande minimum 50 pièces, commandes mixtes possibles.
 - [À propos](https://moroccanbeautywholesale.com/fr/about/): Qui nous sommes, notre usine à Agadir et le déroulement d'une commande.
 - [Bienfaits](https://moroccanbeautywholesale.com/fr/benefits/): Ingrédients cosmétiques marocains et leurs usages.
+- [Catalogue produits](https://moroccanbeautywholesale.com/fr/products/): Huile d'argan, savon noir, ghassoul, eau de rose, gants kessa et kits hammam prêts à revendre.
+- [Spas et hammams](https://moroccanbeautywholesale.com/fr/spa-hammam-supplies/): Les produits à stocker et le déroulement d'une première commande.
+- [Hôtels et riads](https://moroccanbeautywholesale.com/fr/hotel-amenities/): Produits marocains pour salles de bains, attentions en chambre et spas d'hôtel.
+- [Boutiques et e-commerçants](https://moroccanbeautywholesale.com/fr/shops-online-sellers/): Produits prêts à vendre, coffrets et étiquette personnalisée.
+- Guides des ingrédients : [argan](https://moroccanbeautywholesale.com/fr/benefits/argan-oil/), [figue de Barbarie](https://moroccanbeautywholesale.com/fr/benefits/prickly-pear-seed-oil/), [savon noir](https://moroccanbeautywholesale.com/fr/benefits/moroccan-black-soap/), [rhassoul](https://moroccanbeautywholesale.com/fr/benefits/rhassoul-clay/), [aker fassi](https://moroccanbeautywholesale.com/fr/benefits/aker-fassi/), [nila](https://moroccanbeautywholesale.com/fr/benefits/nila-powder/), [eau de rose](https://moroccanbeautywholesale.com/fr/benefits/rose-water/), [rose musquée](https://moroccanbeautywholesale.com/fr/benefits/rosehip-seed-oil/), [huile de massage eucalyptus](https://moroccanbeautywholesale.com/fr/benefits/eucalyptus-massage-oil/), [henné](https://moroccanbeautywholesale.com/fr/benefits/henna-powder/), [gant kessa](https://moroccanbeautywholesale.com/fr/benefits/kessa-glove/).
 - [Marque blanche](https://moroccanbeautywholesale.com/fr/private-label/): Votre marque sur des cosmétiques marocains dès 50 pièces.
 - [Blog](https://moroccanbeautywholesale.com/fr/blog/): Guides pour acheteurs : argan, savon noir, rhassoul, marque blanche, kits hammam, import.
 - [Contact](https://moroccanbeautywholesale.com/fr/contact/): Demandez la liste de prix ou posez une question.
@@ -25,6 +35,11 @@
 - [الرئيسية](https://moroccanbeautywholesale.com/ar/): منتجات تجميل مغربية بالجملة، الحد الأدنى للطلب 50 قطعة، ويمكن خلط المنتجات في طلبية واحدة.
 - [من نحن](https://moroccanbeautywholesale.com/ar/about/): من نحن، ومعملنا في أكادير، وكيف تتم الطلبية.
 - [الفوائد](https://moroccanbeautywholesale.com/ar/benefits/): مكونات التجميل المغربية واستخدامات كل مكون.
+- [كتالوج المنتجات](https://moroccanbeautywholesale.com/ar/products/): زيت الأركان، الصابون البلدي، الغاسول، ماء الورد، الكيس وأطقم الحمام جاهزة للبيع.
+- [السبا والحمامات](https://moroccanbeautywholesale.com/ar/spa-hammam-supplies/): ما تحتاجه مراكز السبا والحمامات وكيف تتم الطلبية الأولى.
+- [الفنادق والرياضات](https://moroccanbeautywholesale.com/ar/hotel-amenities/): منتجات مغربية لحمامات الغرف وهدايا الضيوف وسبا الفندق.
+- [المتاجر وبائعو الإنترنت](https://moroccanbeautywholesale.com/ar/shops-online-sellers/): منتجات جاهزة للبيع وأطقم وعلامة خاصة.
+- أدلة المكونات: [الأركان](https://moroccanbeautywholesale.com/ar/benefits/argan-oil/)، [التين الشوكي](https://moroccanbeautywholesale.com/ar/benefits/prickly-pear-seed-oil/)، [الصابون البلدي](https://moroccanbeautywholesale.com/ar/benefits/moroccan-black-soap/)، [الغاسول](https://moroccanbeautywholesale.com/ar/benefits/rhassoul-clay/)، [العكر الفاسي](https://moroccanbeautywholesale.com/ar/benefits/aker-fassi/)، [النيلة](https://moroccanbeautywholesale.com/ar/benefits/nila-powder/)، [ماء الورد](https://moroccanbeautywholesale.com/ar/benefits/rose-water/)، [زيت ثمر الورد](https://moroccanbeautywholesale.com/ar/benefits/rosehip-seed-oil/)، [زيت التدليك بالأوكالبتوس](https://moroccanbeautywholesale.com/ar/benefits/eucalyptus-massage-oil/)، [الحناء](https://moroccanbeautywholesale.com/ar/benefits/henna-powder/)، [كيس الحمام](https://moroccanbeautywholesale.com/ar/benefits/kessa-glove/).
 - [العلامة الخاصة](https://moroccanbeautywholesale.com/ar/private-label/): ضع علامتك التجارية على منتجات التجميل المغربية ابتداءً من 50 قطعة.
 - [المدونة](https://moroccanbeautywholesale.com/ar/blog/): أدلة للمشترين: الأرغان، الصابون الأسود، الغاسول، العلامة الخاصة، أطقم الحمام، الاستيراد.
 - [اتصل بنا](https://moroccanbeautywholesale.com/ar/contact/): اطلب قائمة الأسعار أو اطرح سؤالاً.
